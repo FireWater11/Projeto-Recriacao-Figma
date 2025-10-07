@@ -1,0 +1,163 @@
+body {
+    font-family: 'Inter';
+    font-size: 16px;
+    font-weight: 400;
+    background-color: #00030C;
+    color: #FFFFFF;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.combo-principal {
+    text-align: center;
+    background-image: url("img/Background.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    align-items: center;
+}
+
+.grid-container {
+    height: 100vh;
+    grid-template-columns: 50% 50%;
+    display: grid;
+}
+
+.botao-assinar {
+    background-color: #167BF7;
+    color: #FFFFFF;
+    border-radius: 5px;
+    width: 470px;
+    padding: 16px;
+    margin-bottom: 16px;
+    display: block;
+    text-decoration: none;
+}
+
+.botao-assinar:hover {
+    color: #00030C;
+    background-color: #3c92fa;
+}
+
+.botao-secundario {
+    border: 2px solid #FFFFFF;
+    background-color: transparent;
+}
+
+.botao-combo {
+    display: inline-block;
+    margin-top: 16px;
+}
+
+.aviso-preco {
+    color: #C0C0C0;
+    font-size: 12px;
+}
+
+.titulo-principal {
+    font-size: 28px;
+    font-weight: 700;
+    position: relative;
+    left: -50px;
+}
+
+.imagem-combo {
+    margin-top: 16px;
+    margin-bottom: 32px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.conteudo-caixa {
+    margin-left: 96px;
+    margin-right: 96px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.imagem-plataformas {
+    width: 80%;
+}
+
+.secundario {
+    align-items: center;
+    margin-left: 160px;
+    margin-right: 160px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.titulo-descricao {
+    font-weight: 700;
+    font-size: 48px;
+    margin-bottom: 1.6px;
+    color: #FFFFFF;
+}
+
+.texto-descricao {
+    color: #C0C0C0;
+}
+
+.descricao-texto {
+    padding: 32px;
+}
+
+.lista-itens {
+    margin-top: 80px;
+    margin-bottom: 80px;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+.lista-dispositivos {
+    text-align: center;
+}
+
+.titulo-dispositivos {
+    font-size: 48px;
+    color: #FFFFFF;
+}
+
+.nome-dispositivo {
+    font-size: 32px;
+    color: #FFFFFF;
+}
+
+.rodape-site {
+    margin-top: 80px;
+    margin-bottom: 80px;
+    margin-left: 48px;
+    margin-right: 48px;
+    text-align: center;
+}
+
+.links-rodape {
+    margin-top: 16px;
+    list-style-type: none;
+    justify-content: center;
+    display: flex;
+}
+
+.item-link a {
+    color: #FFFFFF;
+    margin-left: 16px;
+    text-decoration: none;
+}
+
+.texto-rodape {
+    font-size: 14px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    color: #C0C0C0;
+}
+
+.item-link a:hover {
+    color: #167BF7;
+}
+
+.item-link a:active {
+    color: purple;
+}
